@@ -99,7 +99,7 @@ export const siteConfig = {
     },
     {
       title: 'Lunch',
-      description: 'Lunch provided — refuel and get back to building.',
+      description: 'Self-sponsored lunch break — step out, recharge, and get back to building.',
       time: '01:00 PM · Day 1 · 4th December',
     },
     {
