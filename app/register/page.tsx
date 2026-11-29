@@ -55,17 +55,10 @@ export default function RegisterPage() {
             </div>
 
             {registrationOpen ? (
-              /* Google Form embed */
-              <div className="w-full overflow-hidden">
-                <iframe
-                  src="https://docs.google.com/forms/d/e/1FAIpQLSezFsgSAXNPY9pFXWZo0_JXk_NZA1_I9qCL2Kn32Ktdj-YpVQ/viewform?embedded=true"
-                  width="100%"
-                  style={{ minHeight: '100vh', border: 'none' }}
-                  title="HYPERION Registration Form"
-                  loading="lazy"
-                >
-                  Loading form…
-                </iframe>
+              /* ── TODO: paste registration form here when registrations reopen ── */
+              /* Example: <iframe src="YOUR_GOOGLE_FORM_URL?embedded=true" width="100%" style={{ minHeight: '100vh', border: 'none' }} /> */
+              <div className="py-10 text-center">
+                <p className="font-display text-2xl tracking-wide">Form goes here.</p>
               </div>
             ) : (
               /* ── Registrations closed ─────────────────────────────────────── */

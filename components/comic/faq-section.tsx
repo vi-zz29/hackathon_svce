@@ -21,7 +21,7 @@ const faqs = [
   { q: 'How long is the hackathon?', a: '24 hours.' },
   {
     q: 'How do I register?',
-    a: 'Use the "Register Now" button anywhere on this site, or visit hyperion.svce.ac.in/register directly. Fill in your team details and submit — you will receive a unique Registration ID as confirmation.',
+    a: 'Registrations are currently closed. Keep an eye on this website for announcements when registrations reopen.',
   },
   {
     q: 'When will the date, schedule and prizes be announced?',
