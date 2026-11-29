@@ -15,7 +15,7 @@ const ORGANISERS = [
   'Akhil Kumar Lohar',
 ]
 
-const DEVELOPERS = ['Vaishnavi Shankar', 'Subhiksha R']
+const DEVELOPERS = ['Vaishnavi Shankar', 'Subhiksha R', 'Mohammad Safwan', 'Akhil Kumar Lohar']
 
 function CreditsPopover() {
   const [open, setOpen] = useState(false)
