@@ -1,4 +1,4 @@
-import { Bot, Brain, Cog, Code, Cpu, Leaf, PenTool, Zap } from 'lucide-react'
+import { Bot, Brain, Cog, Code, Cpu, ExternalLink, Leaf, PenTool, Zap } from 'lucide-react'
 import { SectionHeading } from './primitives'
 
 const domains = [
@@ -18,7 +18,7 @@ export function ChallengeSection() {
       <div className="mx-auto max-w-7xl px-4 py-20 sm:px-6 lg:px-8">
         <div data-reveal="up" className="comic-shadow-lg border-4 border-ink bg-paper p-6 sm:p-10">
           <div className="grid gap-8 lg:grid-cols-[1.2fr_1fr] lg:items-center">
-            <SectionHeading kicker="The Challenge · Open Innovation" title="No fixed tracks." accent="No limits to ideas." />
+            <SectionHeading kicker="The Challenge" title="No fixed tracks." accent="No limits to ideas." />
             <p data-reveal="right" style={{ ['--reveal-delay' as string]: '250ms' }} className="text-pretty text-lg leading-relaxed text-ink/85">
               Think beyond boundaries. Whether your idea involves mechanical engineering, electronics, computer
               science, sustainability, automation, design or a combination of disciplines, this is your
@@ -45,7 +45,17 @@ export function ChallengeSection() {
             ))}
           </ul>
 
-          <div className="mt-12 flex justify-center">
+          <div className="mt-10 flex flex-col items-center gap-6">
+            <a
+              href="https://www.instagram.com/hyperion.svce?fqnt=MXJqZnd6YTZ6YW93bw=="
+              target="_blank"
+              rel="noopener noreferrer"
+              className="comic-shadow-sm inline-flex items-center gap-3 border-[3px] border-ink bg-comic-red px-6 py-3 font-display text-2xl tracking-wide text-paper transition-transform hover:-translate-y-0.5"
+            >
+              <ExternalLink className="size-6" aria-hidden="true" />
+              EXPLORE PROBLEM STATEMENTS
+            </a>
+
             <div
               data-reveal="bubble"
               className="speech-bubble -rotate-2 bg-comic-yellow px-8 py-4"
