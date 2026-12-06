@@ -176,7 +176,7 @@ export function SiteHeader() {
               href={registerHref}
               className="comic-shadow-sm hidden border-[3px] border-ink bg-comic-red px-4 py-1.5 font-display text-lg tracking-wide text-paper transition-transform hover:-translate-y-0.5 sm:inline-block"
             >
-              REGISTER
+              FEEDBACK
             </a>
           ) : (
             <button
@@ -184,7 +184,7 @@ export function SiteHeader() {
               disabled
               className="hidden cursor-not-allowed border-[3px] border-ink bg-paper-dark px-4 py-1.5 font-display text-lg tracking-wide text-ink/70 sm:inline-block"
             >
-              REGISTER · SOON
+              FEEDBACK · SOON
             </button>
           )}
           <button

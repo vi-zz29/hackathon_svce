@@ -41,13 +41,13 @@ export const siteConfig = {
    * registration form, or point to an external Google Form URL.
    * While null, every registration button stays disabled.
    */
-  registrationUrl: '/register' as string | null,
+  registrationUrl: 'https://forms.gle/JGPbDQngit4Qmoev9' as string | null,
 
   /**
    * ISO 8601 datetime when registration opens, e.g. "2027-01-01T00:00:00+05:30".
    * While null, the status API returns "not_open" and buttons stay disabled.
    */
-  registrationOpensAt: null as string | null,
+  registrationOpensAt: new Date().toISOString() as string | null,
 
   /**
    * ISO 8601 datetime when registration closes. While null, registration stays

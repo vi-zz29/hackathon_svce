@@ -13,7 +13,7 @@ const sizes: Record<Size, string> = {
 
 const labels: Record<RegStatus, string> = {
   not_open: 'REGISTRATION OPENING SOON',
-  open: 'REGISTER NOW',
+  open: 'FEEDBACK',
   closed: 'REGISTRATIONS CLOSED',
   full: 'ALL SLOTS FILLED',
 }
